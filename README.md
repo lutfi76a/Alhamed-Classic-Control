@@ -8,12 +8,17 @@
 
 [![Download](https://img.shields.io/badge/Download_for_Windows-2.2.0-0a93b5?style=for-the-badge&logo=windows)](https://github.com/lutfi76a/Alhamed-Classic-Control/releases/latest/download/Alhamed-Classic-Control-Setup.exe)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/962796190098)
+[![YouTube](https://img.shields.io/badge/YouTube-Watch_video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/gGTSCHtoUE0)
 
 Free 3-day trial, all features included · تجربة مجانية 3 أيام بكل الميزات
 
 [English](#english) · [العربية](#arabic)
 
 ![Forward / reverse motor circuit running](images/motor.png)
+
+**Watch the video · شاهد الفيديو (3:22)**
+
+<a href="https://youtu.be/gGTSCHtoUE0"><img src="https://i.ytimg.com/vi/gGTSCHtoUE0/maxresdefault.jpg" alt="Alhamed Classic Control video on YouTube" width="640"></a>
 
 </div>
 
