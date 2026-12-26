@@ -6,7 +6,7 @@
 
 **ارسم دوائر التحكم الكهربائية ووصّلها وشغّلها على كمبيوترك**
 
-[![Download](https://img.shields.io/badge/Download_for_Windows-2.1.0-0a93b5?style=for-the-badge&logo=windows)](https://github.com/lutfi76a/Alhamed-Classic-Control/releases/latest/download/Alhamed-Classic-Control-Setup.exe)
+[![Download](https://img.shields.io/badge/Download_for_Windows-2.2.0-0a93b5?style=for-the-badge&logo=windows)](https://github.com/lutfi76a/Alhamed-Classic-Control/releases/latest/download/Alhamed-Classic-Control-Setup.exe)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/962796190098)
 
 Free 3-day trial, all features included · تجربة مجانية 3 أيام بكل الميزات
@@ -28,7 +28,7 @@ Alhamed Classic Control is a Windows program for electricians, technicians and s
 
 - **Motor control:** contactors, overload relays, timers, selector switches, breakers and signal lamps, with ready-made examples such as forward/reverse and star-delta.
 - **Variable frequency drives (VFD):** a live display with moving numbers, keypad, speed potentiometer, 0-10 V and 4-20 mA inputs, preset speeds, fault codes and a braking resistor.
-- **Built-in PLC (S7-1200 style):** wire the inputs and outputs, write the ladder program and watch it run.
+- **Built-in PLC (S7-1200 style):** wire the inputs and outputs, write the ladder program and watch it run. Includes analog inputs and outputs, an expansion module, a level/temperature transmitter, and the NORM_X and SCALE_X blocks.
 - **Electronics with real voltages and currents:** NPN and PNP transistors, N and P-channel MOSFETs, resistors, potentiometer, LDR, capacitors, diodes, LEDs, relay coils, DC buzzer, the 555 timer and logic gates.
 - **Realistic view:** panel door, breakers, contactors and motors that you can operate.
 - **Drawing sheets:** several pages, wire numbers, a title block, printing, and export to PNG or PDF.
@@ -76,7 +76,7 @@ To subscribe, open **Help → Subscribe** in the program, or write on [WhatsApp]
 
 - **التحكم بالمحركات:** كونتاكتورات وأوفرلود ومؤقتات ومفاتيح اختيار وقواطع ولمبات بيان، مع أمثلة جاهزة مثل أمامي/عكسي وستار-دلتا.
 - **مغيرات السرعة (VFD):** شاشة حية بأرقام تتحرك، وأزرار تشغيل، ومقاومة متغيرة للسرعة، ومداخل 0-10 فولت و4-20 ملي أمبير، وسرعات ثابتة، وأكواد أعطال، ومقاومة فرامل.
-- **PLC مدمج (بنمط S7-1200):** وصّل المداخل والمخارج، واكتب برنامج السلم، وشاهده وهو يعمل.
+- **PLC مدمج (بنمط S7-1200):** وصّل المداخل والمخارج، واكتب برنامج السلم، وشاهده وهو يعمل. ويشمل مداخل ومخارج أنالوج، وموديول توسعة، وحساس مستوى وحرارة، وبلوكات NORM_X و SCALE_X.
 - **الإلكترونيات بجهد وتيار حقيقيين:** ترانزستورات NPN و PNP، وموسفيت N و P، ومقاومات، ومقاومة متغيرة، و LDR، ومكثفات، وديودات، وليدات، وملفات ريليه، وبازر DC، والمؤقت 555، والبوابات المنطقية.
 - **العرض الواقعي:** باب اللوحة والقواطع والكونتاكتورات والمحركات، وتشغّلها بنفسك.
 - **صفحات رسم:** عدة صفحات، وأرقام أسلاك، وجدول عنوان، وطباعة، وتصدير PNG أو PDF.
