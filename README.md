@@ -34,7 +34,7 @@ Alhamed Classic Control is a Windows program for electricians, technicians and s
 - **Motor control:** contactors, overload relays, timers, selector switches, breakers and signal lamps, with ready-made examples such as forward/reverse and star-delta.
 - **Variable frequency drives (VFD):** a live display with moving numbers, keypad, speed potentiometer, 0-10 V and 4-20 mA inputs, preset speeds, fault codes and a braking resistor.
 - **Built-in PLC (S7-1200 style):** wire the inputs and outputs, write the ladder program and watch it run. Includes analog inputs and outputs, an expansion module, a level/temperature transmitter, and the NORM_X and SCALE_X blocks.
-- **Electronics with real voltages and currents:** NPN and PNP transistors, N and P-channel MOSFETs, resistors, potentiometer, LDR, capacitors, diodes, LEDs, relay coils, DC buzzer, the 555 timer and logic gates.
+- **Electronics with real voltages and currents:** NPN and PNP transistors, N and P-channel MOSFETs, resistors, potentiometer, LDR, capacitors, diodes, Zener diodes, DIACs, TRIACs, LEDs, relay coils, DC motor, 220 V AC lamp, DC buzzer, the 555 timer and logic gates.
 - **Realistic view:** panel door, breakers, contactors and motors that you can operate.
 - **Drawing sheets:** several pages, wire numbers, a title block, printing, and export to PNG or PDF.
 - **Multimeter and timing diagram.**
@@ -82,7 +82,7 @@ To subscribe, open **Help → Subscribe** in the program, or write on [WhatsApp]
 - **التحكم بالمحركات:** كونتاكتورات وأوفرلود ومؤقتات ومفاتيح اختيار وقواطع ولمبات بيان، مع أمثلة جاهزة مثل أمامي/عكسي وستار-دلتا.
 - **مغيرات السرعة (VFD):** شاشة حية بأرقام تتحرك، وأزرار تشغيل، ومقاومة متغيرة للسرعة، ومداخل 0-10 فولت و4-20 ملي أمبير، وسرعات ثابتة، وأكواد أعطال، ومقاومة فرامل.
 - **PLC مدمج (بنمط S7-1200):** وصّل المداخل والمخارج، واكتب برنامج السلم، وشاهده وهو يعمل. ويشمل مداخل ومخارج أنالوج، وموديول توسعة، وحساس مستوى وحرارة، وبلوكات NORM_X و SCALE_X.
-- **الإلكترونيات بجهد وتيار حقيقيين:** ترانزستورات NPN و PNP، وموسفيت N و P، ومقاومات، ومقاومة متغيرة، و LDR، ومكثفات، وديودات، وليدات، وملفات ريليه، وبازر DC، والمؤقت 555، والبوابات المنطقية.
+- **الإلكترونيات بجهد وتيار حقيقيين:** ترانزستورات NPN و PNP، وموسفيت N و P، ومقاومات، ومقاومة متغيرة، و LDR، ومكثفات، وديودات، وزينر، ودياك، وترياك، وليدات، وملفات ريليه، وموتور DC، ومصباح 220 فولت AC، وبازر DC، والمؤقت 555، والبوابات المنطقية.
 - **العرض الواقعي:** باب اللوحة والقواطع والكونتاكتورات والمحركات، وتشغّلها بنفسك.
 - **صفحات رسم:** عدة صفحات، وأرقام أسلاك، وجدول عنوان، وطباعة، وتصدير PNG أو PDF.
 - **ملتيميتر ومخطط زمني.**
