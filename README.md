@@ -6,7 +6,7 @@
 
 **ارسم دوائر التحكم الكهربائية ووصّلها وشغّلها على كمبيوترك**
 
-[![Download](https://img.shields.io/badge/Download_for_Windows-2.3.0-0a93b5?style=for-the-badge&logo=windows)](https://github.com/lutfi76a/Alhamed-Classic-Control/releases/latest/download/Alhamed-Classic-Control-Setup.exe)
+[![Download](https://img.shields.io/badge/Download_for_Windows-2.4.0-0a93b5?style=for-the-badge&logo=windows)](https://github.com/lutfi76a/Alhamed-Classic-Control/releases/latest/download/Alhamed-Classic-Control-Setup.exe)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/962796190098)
 [![YouTube](https://img.shields.io/badge/YouTube-Watch_video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/gGTSCHtoUE0)
 
@@ -16,7 +16,11 @@ Free 3-day trial, all features included · تجربة مجانية 3 أيام ب
 
 ![Forward / reverse motor circuit running](images/motor.png)
 
-**Watch the video · شاهد الفيديو (3:22)**
+**3D Factory · المصنع 3D (2:53)**
+
+<a href="https://youtu.be/OM1IOyIWE3A"><img src="https://i.ytimg.com/vi/OM1IOyIWE3A/maxresdefault.jpg" alt="Alhamed Classic Control 3D Factory video on YouTube" width="640"></a>
+
+**The program · البرنامج (3:22)**
 
 <a href="https://youtu.be/gGTSCHtoUE0"><img src="https://i.ytimg.com/vi/gGTSCHtoUE0/maxresdefault.jpg" alt="Alhamed Classic Control video on YouTube" width="640"></a>
 
@@ -33,14 +37,19 @@ Alhamed Classic Control is a Windows program for electricians, technicians and s
 
 - **Motor control:** contactors, overload relays, timers, selector switches, breakers and signal lamps, with ready-made examples such as forward/reverse and star-delta.
 - **Variable frequency drives (VFD):** a live display with moving numbers, keypad, speed potentiometer, 0-10 V and 4-20 mA inputs, preset speeds, fault codes and a braking resistor.
-- **Built-in PLC (S7-1200 style):** wire the inputs and outputs, write the ladder program and watch it run. Includes analog inputs and outputs, an expansion module, a level/temperature transmitter, and the NORM_X and SCALE_X blocks.
+- **Built-in PLC (S7-1200 style):** wire the inputs and outputs, write the ladder program and watch it run. Includes analog inputs and outputs, an expansion module, a level/temperature transmitter, and the NORM_X, SCALE_X, PID, PWM and maths blocks.
+- **3D Factory (new in 2.4.0):** conveyors, load cells, air pushers, a turntable, a crane, a 3-floor lift, water tanks and a PID oven, driven by the PLC or by plain contactors. 11 ready scenes, sound for every part, and its own window for a second screen.
 - **Electronics with real voltages and currents:** NPN and PNP transistors, N and P-channel MOSFETs, resistors, potentiometer, LDR, capacitors, diodes, Zener diodes, DIACs, TRIACs, thyristors (SCR), LEDs, relay coils, DC motor, DC lamp, DC buzzer, the 555 timer and logic gates. When a part burns out, the reason is written beside it.
 - **Realistic view:** panel door, breakers, contactors and motors that you can operate.
-- **Drawing sheets:** several pages, wire numbers, a title block, printing, and export to PNG or PDF.
+- **Drawing sheets:** several pages, wire numbers, a title block, printing, export to PNG or PDF, and a full PDF report.
 - **Multimeter and timing diagram.**
 - **Interface in English, Arabic and Swedish,** with light and dark modes.
 
 ### Screenshots
+
+**3D Factory: sorting by weight with a turntable**
+
+![3D Factory](images/factory.png)
 
 | VFD with live display | PLC with ladder program |
 |---|---|
@@ -58,13 +67,15 @@ Alhamed Classic Control is a Windows program for electricians, technicians and s
 
 Requires 64-bit Windows 10 or 11.
 
+**User guide (PDF):** [English](https://github.com/lutfi76a/Alhamed-Classic-Control/releases/latest/download/Alhamed-Classic-Control-User-Guide-English.pdf) · [Arabic](https://github.com/lutfi76a/Alhamed-Classic-Control/releases/latest/download/Alhamed-Classic-Control-User-Guide-Arabic.pdf)
+
 ### Price
 
 | Plan | Price |
 |---|---|
-| Free trial | 3 days, all features |
-| Monthly | $3 per month |
-| Lifetime | $10, paid once |
+| Free trial | 3 days, 3D Factory included |
+| Monthly | $3 per month, without the 3D Factory |
+| Lifetime | $10, paid once, 3D Factory included |
 
 To subscribe, open **Help → Subscribe** in the program, or write on [WhatsApp](https://wa.me/962796190098). You receive an activation code for your PC.
 
@@ -81,14 +92,19 @@ To subscribe, open **Help → Subscribe** in the program, or write on [WhatsApp]
 
 - **التحكم بالمحركات:** كونتاكتورات وأوفرلود ومؤقتات ومفاتيح اختيار وقواطع ولمبات بيان، مع أمثلة جاهزة مثل أمامي/عكسي وستار-دلتا.
 - **مغيرات السرعة (VFD):** شاشة حية بأرقام تتحرك، وأزرار تشغيل، ومقاومة متغيرة للسرعة، ومداخل 0-10 فولت و4-20 ملي أمبير، وسرعات ثابتة، وأكواد أعطال، ومقاومة فرامل.
-- **PLC مدمج (بنمط S7-1200):** وصّل المداخل والمخارج، واكتب برنامج السلم، وشاهده وهو يعمل. ويشمل مداخل ومخارج أنالوج، وموديول توسعة، وحساس مستوى وحرارة، وبلوكات NORM_X و SCALE_X.
+- **PLC مدمج (بنمط S7-1200):** وصّل المداخل والمخارج، واكتب برنامج السلم، وشاهده وهو يعمل. ويشمل مداخل ومخارج أنالوج، وموديول توسعة، وحساس مستوى وحرارة، وبلوكات NORM_X و SCALE_X و PID و PWM والحساب.
+- **المصنع 3D (جديد في 2.4.0):** سيور ولود سيل ودفاشات هواء وطاولة دوّارة ورافعة ومصعد 3 طوابق وخزانات مياه وفرن بمتحكم PID، تشغّلها من الـ PLC أو من كونتاكتورات عادية. فيه 11 مشهداً جاهزاً، وصوت لكل قطعة، ونافذة مستقلة لشاشة ثانية.
 - **الإلكترونيات بجهد وتيار حقيقيين:** ترانزستورات NPN و PNP، وموسفيت N و P، ومقاومات، ومقاومة متغيرة، و LDR، ومكثفات، وديودات، وزينر، ودياك، وترياك، وثايرستور، وليدات، وملفات ريليه، وموتور DC، ومصباح DC، وبازر DC، والمؤقت 555، والبوابات المنطقية. وإذا احترقت قطعة يُكتب السبب بجانبها.
 - **العرض الواقعي:** باب اللوحة والقواطع والكونتاكتورات والمحركات، وتشغّلها بنفسك.
-- **صفحات رسم:** عدة صفحات، وأرقام أسلاك، وجدول عنوان، وطباعة، وتصدير PNG أو PDF.
+- **صفحات رسم:** عدة صفحات، وأرقام أسلاك، وجدول عنوان، وطباعة، وتصدير PNG أو PDF، وتقرير PDF كامل.
 - **ملتيميتر ومخطط زمني.**
 - **واجهة بالعربية والإنجليزية والسويدية،** مع وضع فاتح وداكن.
 
 ### صور
+
+**المصنع 3D: فرز حسب الوزن بطاولة دوّارة**
+
+![المصنع 3D](images/factory.png)
 
 **الواجهة العربية بالوضع الداكن**
 
@@ -110,13 +126,15 @@ To subscribe, open **Help → Subscribe** in the program, or write on [WhatsApp]
 
 يحتاج ويندوز 10 أو 11 (‏64 بت).
 
+**دليل الاستخدام (PDF):** [بالعربي](https://github.com/lutfi76a/Alhamed-Classic-Control/releases/latest/download/Alhamed-Classic-Control-User-Guide-Arabic.pdf) · [بالإنجليزي](https://github.com/lutfi76a/Alhamed-Classic-Control/releases/latest/download/Alhamed-Classic-Control-User-Guide-English.pdf)
+
 ### الأسعار
 
 | الخطة | السعر |
 |---|---|
-| تجربة مجانية | 3 أيام بكل الميزات |
-| شهري | 3$ في الشهر |
-| مدى الحياة | 10$ مرة واحدة |
+| تجربة مجانية | 3 أيام، والمصنع 3D ضمنها |
+| شهري | 3$ في الشهر، بدون المصنع 3D |
+| مدى الحياة | 10$ مرة واحدة، والمصنع 3D ضمنها |
 
 للاشتراك افتح **مساعدة ← الاشتراك** داخل البرنامج، أو راسلنا على [الواتساب](https://wa.me/962796190098)، ويصلك كود تفعيل لجهازك.
 
